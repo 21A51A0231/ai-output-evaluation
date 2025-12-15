@@ -1,0 +1,6 @@
+image_name,expected_label,ai_predicted_label
+img1.jpg,Shirt,T-Shirt
+img2.jpg,Shoes,Shoes
+img3.jpg,Bag,Backpack
+img4.jpg,Watch,Watch
+img5.jpg,Shirt,Shirt
